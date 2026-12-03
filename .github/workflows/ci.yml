@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "hello graphide" && uname -a
+
+
+
+
+
+
+
+
+
+
+
